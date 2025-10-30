@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bundle & Save</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 340px;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .bundle {
+      border: 2px solid #ccc;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      padding: 15px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .bundle.active {
+      border-color: #16a34a;
+      background: #f0fdf4;
+    }
+
+    .bundle-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .bundle-header h3 {
+      margin: 0;
+    }
+
+    .bundle-header span {
+      color: #16a34a;
+      font-weight: bold;
+    }
+
+    .options {
+      margin-top: 10px;
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .options.active {
+      display: block;
+    }
+
+    .option-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .option-row select {
+      padding: 4px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      width: 45%;
+    }
+
+    .total {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .btn {
+      width: 100%;
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #15803d;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-5px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Bundle & Save</h2>
+
+    <div class="bundle" data-id="1" data-price="195">
+      <div class="bundle-header">
+        <h3>1 Pair</h3>
+        <div>
+          <strong>DKK 195.00</strong><br />
+          <span>50% OFF</span>
+        </div>
+      </div>
+      <div class="options">
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="bundle" data-id="2" data-price="345">
+      <div class="bundle-header">
+        <h3>2 Pair</h3>
+        <div>
+          <strong>DKK 345.00</strong><br />
+          <span>40% OFF</span>
+        </div>
+      </div>
+      <div class="options">
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="bundle" data-id="3" data-price="528">
+      <div class="bundle-header">
+        <h3>3 Pair</h3>
+        <div>
+          <strong>DKK 528.00</strong><br />
+          <span>60% OFF</span>
+        </div>
+      </div>
+      <div class="options">
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+        <div class="option-row">
+          <select>
+            <option>Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Select Colour</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="total">
+      <span>Total:</span>
+      <span id="total">DKK 0.00</span>
+    </div>
+
+    <button class="btn">+ Add to Cart</button>
+  </div>
+
+  <script>
+    const bundles = document.querySelectorAll(".bundle");
+    const totalDisplay = document.getElementById("total");
+
+    bundles.forEach(bundle => {
+      bundle.addEventListener("click", () => {
+        bundles.forEach(b => {
+          b.classList.remove("active");
+          b.querySelector(".options").classList.remove("active");
+        });
+
+        bundle.classList.add("active");
+        bundle.querySelector(".options").classList.add("active");
+
+        const price = bundle.getAttribute("data-price");
+        totalDisplay.textContent = `DKK ${price}.00`;
+      });
+    });
+  </script>
+
+</body>
+</html>
